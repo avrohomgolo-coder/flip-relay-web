@@ -4,11 +4,11 @@
     "publishedAt": "2026-09-30T14:44:00Z"
   },
   "tablet": {
-    "sha": "768d7af675f144ae181f3e9f8268246bb4cff5a0",
-    "publishedAt": "2026-12-28T17:37:58Z",
-    "build": 754,
-    "notes": "Encryption: tablet checks every 30 seconds until it gets the key, marks itself code-paired, dashboard-paired devices skip encryption",
-    "apkSha256": "0529852e24ffa9701ab119bd5dc97a59880f70b34cede1da987e009302545c48"
+    "sha": "110defec0f9ed97890dd4ba9c1172ca366748419",
+    "publishedAt": "2026-12-28T17:51:42Z",
+    "build": 755,
+    "notes": "• New: Settings > Flip phone and sync > Encryption. Scan the Pairing Code on the flip phone and this tablet gets the encryption key. It stays paired as it is.\n• The key now comes only by scanning the flip phone's code. The tablet no longer asks for it by itself.\n• The blinking encryption message on top is gone, except for the moment the key is being fetched.",
+    "apkSha256": "70a3c48f9d4726af7b1324ea5b8bc2800e284b5a6d04304e10c4f6cf84990b43"
   },
   "tablet-regular": {
     "sha": "485df1c6475dfd0c79469b5437d6f2b9971812af",
