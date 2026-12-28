@@ -29,17 +29,17 @@
     "notes": "Fixes messages showing twice after the phone's history sync, and makes opening the app with a large message history much faster (the cleanup of those copies no longer scans every message again and again).\nAlso in this copy: the Performance log (Settings > Performance log), and group texts from a new group start their own group."
   },
   "messageplus_previous": {
-    "versionCode": 26204741,
-    "versionName": "6.4.5-FR GOLOMBECK (build 196)",
-    "url": "https://github.com/avrohomgolo-coder/flip-relay-web/releases/download/messageplus-26204741/messageplus-26204741.apk",
-    "at": 1798172383383,
-    "notes": "• The separate Encryption setting is gone. The key comes with every Pairing Code, and encryption is switched on or off from the dashboard only.\n• If a tablet that was not paired with a code from this phone wants to read messages, \"A device is waiting for your OK\" shows under Pairing Code. The rest of the time there is nothing extra to see."
-  },
-  "messageplus": {
     "versionCode": 26209840,
     "versionName": "6.4.5-FR GOLOMBECK (build 197)",
     "url": "https://github.com/avrohomgolo-coder/flip-relay-web/releases/download/messageplus-26209840/messageplus-26209840.apk",
     "at": 1798478405458,
     "notes": "Encryption fix: devices paired before encryption get the key automatically"
+  },
+  "messageplus": {
+    "versionCode": 26209853,
+    "versionName": "6.4.5-FR GOLOMBECK (build 198)",
+    "url": "https://github.com/avrohomgolo-coder/flip-relay-web/releases/download/messageplus-26209853/messageplus-26209853.apk",
+    "at": 1798479210402,
+    "notes": "Encryption fix: auto-gives key to code-paired tablets, dashboard-paired devices are invisible to encryption"
   }
 }
