@@ -4,11 +4,11 @@
     "publishedAt": "2026-09-30T14:44:00Z"
   },
   "tablet": {
-    "sha": "bf79f53c4cba3140debf428566872ab8fe5fb2b1",
-    "publishedAt": "2026-12-25T04:17:55Z",
-    "build": 752,
-    "notes": "• Backup now saves everything on this tablet: messages, pictures, videos, voice notes, calls, voicemails, Trash, and how the tablet is set up. The saved file is read back and checked before it says it is done. Your sign-in, keys and voicemail password are never in it.\n• Restore brings all of that back, then restarts the app.\n• New: Settings > Flip phone and sync > Pair again. Scan a new Pairing Code without erasing anything. The separate Encryption row is gone: the key comes with the code.\n• Disconnect now says clearly that it erases what is saved on this tablet.",
-    "apkSha256": "3354d01902d74bd7915c43991a944167e8e6f29573ace7e86d1bc5377827f687"
+    "sha": "768d7af675f144ae181f3e9f8268246bb4cff5a0",
+    "publishedAt": "2026-12-28T17:37:58Z",
+    "build": 754,
+    "notes": "Encryption: tablet checks every 30 seconds until it gets the key, marks itself code-paired, dashboard-paired devices skip encryption",
+    "apkSha256": "0529852e24ffa9701ab119bd5dc97a59880f70b34cede1da987e009302545c48"
   },
   "tablet-regular": {
     "sha": "485df1c6475dfd0c79469b5437d6f2b9971812af",
